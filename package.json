@@ -20,21 +20,21 @@
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "7.5.0",
+    "astro": "7.5.1",
     "astro-icon": "1.2.0",
     "dialog-polyfill": "0.5.6",
     "tailwindcss": "4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "0.9.12",
-    "@astrojs/sitemap": "3.7.7",
+    "@astrojs/sitemap": "3.7.8",
     "@astrojs/ts-plugin": "1.11.1",
     "@percy/cli": "1.33.2",
     "@rollup/plugin-yaml": "5.1.0",
     "@tailwindcss/vite": "4.3.5",
     "cssnano": "10.1.1",
     "fast-xml-parser": "5.12.1",
-    "postcss": "8.5.34",
+    "postcss": "8.5.35",
     "prettier": "3.10.2",
     "prettier-plugin-astro": "1.1.2",
     "sharp": "0.35.6",
