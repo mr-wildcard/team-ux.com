@@ -32,7 +32,7 @@
     "@percy/cli": "1.33.2",
     "@rollup/plugin-yaml": "5.1.0",
     "@tailwindcss/vite": "4.3.5",
-    "cssnano": "10.1.1",
+    "cssnano": "10.2.0",
     "fast-xml-parser": "5.12.1",
     "postcss": "8.5.35",
     "prettier": "3.10.3",
